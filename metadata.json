@@ -1,0 +1,6 @@
+{
+  "name": "PaperVault Study Studio",
+  "description": "Cambridge Grades 6-12 past paper archive, PapaCambridge insights, AI chapter tutor, and daily level-based practice questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
